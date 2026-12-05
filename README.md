@@ -22,3 +22,22 @@ Set `app.info.student-id` in `src/main/resources/application.properties`.
 ## Example
     curl -i -X POST localhost:8080/api/customers -H "Content-Type: application/json" \
       -d '{"firstName":"Eve","lastName":"Adams","email":"eve@example.com"}'
+## API Documentation
+
+This project provides REST API endpoints for managing customers.
+
+### Main Features
+- Create a new customer.
+- Retrieve all customers.
+- Retrieve a customer by ID.
+- Update customer information.
+- Delete a customer.
+
+### Technologies Used
+- Java 17
+- Spring Boot
+- Spring Data JPA
+- H2 Database
+
+### API Testing
+The REST API can be tested using Postman or a similar API testing tool.
