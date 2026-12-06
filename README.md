@@ -6,7 +6,7 @@ Spring Boot REST API for managing customers (Java 17, Spring Data JPA, H2).
     mvn spring-boot:run
     mvn test
 
-Set `app.info.student-id` in `src/main/resources/application.properties`.
+Set `app.info.74294` in `src/main/resources/application.properties`.
 
 ## Endpoints
 | Method | URL | Result |
